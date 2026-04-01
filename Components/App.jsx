@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { Analytics } from "@vercel/analytics/react";
 import { getWeatherData } from "./weatherService";
 import WeatherChart from "./LineChart";
 
@@ -67,6 +68,7 @@ export default function App() {
                     </div>
                 </div>
             )}
+            <Analytics />
         </div>
     );
 }
